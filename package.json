@@ -15,7 +15,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@codemirror/lang-python": "^6.2.1",
     "@codemirror/language": "^6.11.2",

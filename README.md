@@ -239,7 +239,7 @@ Want to help make iPuppy Notebooks even better? We'd love your contributions! �
 
 ## 📄 License
 
-MIT License - Feel free to use iPuppy Notebooks for your data science adventures! 🐾
+MITNC-1.0 License - Feel free to use iPuppy Notebooks for your data science adventures! 🐾
 
 ## 🐕 About the Creator
 
